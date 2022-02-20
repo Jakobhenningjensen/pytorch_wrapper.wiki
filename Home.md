@@ -2,8 +2,8 @@ For a guide on how to install and use this module, please see [here](https://git
 
 # Oveview
 
-- [Network-wrapper]
-- [Define loss-function]
-- [Define validation-score]
+- [Network-wrapper]()
+- [Define loss-function]()
+- [Define validation-score]()
 - Additional training functions
-    - daler
+    - [daller]()
